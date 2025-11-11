@@ -1,0 +1,122 @@
+body{
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    a{
+        text-decoration: none;
+    }
+}
+
+
+.botonfijo{
+    position: fixed;
+    bottom: 3rem;
+    right:3rem;
+    color: white;
+    padding: 1.5rem;
+    background-color: rgb(13, 113, 196);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    z-index: 3;
+}
+
+
+.cabecera{
+    width: 100%;
+    font-size: 1.1rem;
+    .barranav{
+        position: sticky;
+        top: 0;
+        width: 100%;
+        height: 5vh;
+        background-color: rgb(13, 113, 196);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        div{
+            display: flex;
+            width: 40%;
+            justify-content: space-between;
+            gap: 1rem;
+            a{
+            color: white;
+        }
+        }
+
+        
+        
+        
+    }
+    .imagencabecera{
+        width: 100%;
+        img{
+            width: 100%;
+            object-fit: cover;
+        }
+    }
+}
+
+
+.contenedor{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem;
+
+    
+    aside{
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+        background-color: blanchedalmond;
+        height: fit-content;
+        top: 0;
+        position: sticky;
+        width: 12%;
+        min-width: fit-content;
+        nav{
+            gap: 1rem;
+            margin-bottom: 1rem;
+            display: flex;
+            flex-direction: column;
+        }
+    }
+    .contenido{
+        width: 85%;
+        margin-top: -1.3rem;
+        .noticia{
+            p:first-of-type{
+                color: gray;
+                font-style: italic;
+                font-size: 0.8rem;
+                margin-top: -1rem;
+            }
+        }
+
+    }
+
+}
+
+
+
+
+
+
+.imagenpie{
+    img{
+    width: 100%;
+    object-fit: cover;
+    }
+    
+}
+
+
+
+
+
+
